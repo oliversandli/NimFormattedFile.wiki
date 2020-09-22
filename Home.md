@@ -2,6 +2,6 @@ Welcome to the NimFormattedFile wiki!
 
 ## Current Feature(s) In Progress
 
-**Central Config File**, codename `CCF`.
+**Install/Uninstall Scripts**, codename `InS`.
 
-Add a config file for `nff` itself, with options for the user's name, organization, favorite file type, etc.
+Implement proper install and uninstall scripts.
