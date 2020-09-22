@@ -1,6 +1,12 @@
-A roadmap of features-to-come, in *no particular order.* See the [Home](https://github.com/oliversandli/NimFormattedFile/wiki) page for the feature(s) currently being implemented.
+A roadmap of features-to-come, in *no particular order.* See the [Home](https://github.com/oliversandli/NimFormattedFile/wiki) page for the feature(s) currently being implemented. See the [Features Log]() for a list of features already implemented.
 
 *Release Code*s are simply official nicknames for each of the features, so that we don't have to say the full name all the time. :upside_down_face:
+
+## Full Help Message
+
+**Release Code:** `FHM`
+
+Implement a complete `--help` message listing all features and with fun formatting.
 
 ## Timestamp
 
