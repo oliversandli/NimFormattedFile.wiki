@@ -2,6 +2,6 @@ Welcome to the NimFormattedFile wiki!
 
 ## Current Feature(s) In Progress
 
-**Install/Uninstall Scripts**, codename `InS`.
+**Full Help Message**, codename `FHM`.
 
-Implement proper install and uninstall scripts.
+Implement a complete `--help` message listing all features and with fun formatting.
