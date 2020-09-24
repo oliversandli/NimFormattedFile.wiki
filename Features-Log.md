@@ -5,3 +5,9 @@ A log of implemented features.
 **Codename:** `InS`.
 
 Implement proper install and uninstall scripts.
+
+## Full Help Message
+
+**Codename:** `FHM`
+
+Implement a complete `--help` message listing all features and with fun formatting.
