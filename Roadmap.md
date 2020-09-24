@@ -8,6 +8,20 @@ A roadmap of features-to-come, in *no particular order.* See the [Home](https://
 
 Implement a complete `--help` message listing all features and with fun formatting.
 
+## Project Creation
+
+Implement a second "mode" for `nff`, activated by a flag, that initializes a project according to the rules specified in a config file. For instance:
+```bash
+nff --project=pr1 my_cool_project
+cd my_cool_project
+```
+
+Ideas:
+* Git initialization.
+* GitHub integration.
+* List of default files to create.
+* Name files according to the name of the project.
+
 ## Timestamp
 
 **Codename:** `TmS`
