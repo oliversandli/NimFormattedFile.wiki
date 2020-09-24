@@ -2,6 +2,6 @@ Welcome to the NimFormattedFile wiki!
 
 ## Current Feature(s) In Progress
 
-**Full Help Message**, codename `FHM`.
+**Central Config File**, codename `CCF`.
 
-Implement a complete `--help` message listing all features and with fun formatting.
+Add a config file for `nff` itself, with options for the user's name, organization, favorite file type, etc.
