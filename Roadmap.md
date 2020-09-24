@@ -2,12 +2,6 @@ A roadmap of features-to-come, in *no particular order.* See the [Home](https://
 
 *Codename*s are simply official nicknames for each of the features, so that we don't have to say the full name all the time. :upside_down_face:
 
-## Full Help Message
-
-**Codename:** `FHM`
-
-Implement a complete `--help` message listing all features and with fun formatting.
-
 ## Project Creation
 
 Implement a second "mode" for `nff`, activated by a flag, that initializes a project according to the rules specified in a config file. For instance:
