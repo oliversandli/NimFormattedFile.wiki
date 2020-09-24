@@ -4,6 +4,8 @@ A roadmap of features-to-come, in *no particular order.* See the [Home](https://
 
 ## Project Creation
 
+**Codename:** `PrC`
+
 Implement a second "mode" for `nff`, activated by a flag, that initializes a project according to the rules specified in a config file. For instance:
 ```bash
 nff --project=pr1 my_cool_project
