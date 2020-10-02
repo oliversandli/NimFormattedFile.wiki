@@ -15,7 +15,7 @@ Or just
 ```bash
 nff my_cool_project
 ```
-Since directories don’t have file extensions, nff could just assume that since no extension was given, it should create a project.
+Directories don’t have file extensions, so nff could just assume that since no extension was given, it should create a project.
 
 Ideas:
 * Git initialization.
