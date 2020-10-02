@@ -6,11 +6,16 @@ A roadmap of features-to-come, in *no particular order.* See the [Home](https://
 
 **Codename:** `PrC`
 
-Implement a second "mode" for `nff`, activated by a flag, that initializes a project according to the rules specified in a config file. For instance:
+Implement a second "mode" for `nff` that initializes a project according to the rules specified in a config file. For instance:
 ```bash
 nff --project=pr1 my_cool_project
 cd my_cool_project
 ```
+Or just
+```bash
+nff my_cool_project
+```
+Since directories don’t have file extensions, nff could just assume that since no extension was given, it should create a project.
 
 Ideas:
 * Git initialization.
