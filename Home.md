@@ -1,7 +1,7 @@
 Welcome to the NimFormattedFile wiki!
 
-## Current Feature(s) In Progress
+## Expanded Library
 
-**Central Config File**, codename `CCF`.
+**Codename:** `ExL`
 
-Add a config file for `nff` itself, with options for the user's name, organization, favorite file type, etc.
+Increase the number of included config files, and add options in the installer for choosing all/none/some of those configs, as well as merging options for existing installations.
